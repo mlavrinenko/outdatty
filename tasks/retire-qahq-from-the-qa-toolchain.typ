@@ -3,7 +3,7 @@
 #show: task.with(
   title: "Retire qahq from the QA toolchain",
   priority: 5,
-  status: proposed(2026, 12, 17),
+  status: done(2026, 12, 17),
 )
 
 = Problem

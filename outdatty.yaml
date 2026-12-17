@@ -35,11 +35,14 @@ groups:
       - src/commands.rs
       - src/report.rs
       - flake.nix
+      - nix/dev/flake.nix
+      - nix/dev/shell.nix
     dependents:
       - README.md
       - www/index.html
       - skills/outdatty/SKILL.md
       - flake.lock
+      - nix/dev/flake.lock
 
   # The rest of the implementation and its integration tests. A behaviour change
   # should prompt a look at the tests; a test-only edit stays ok (directed).

@@ -24,6 +24,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: DeterminateSystems/nix-installer-action@main
+        with:
+          extra-conf: |
+            extra-substituters = https://mlavrinenko.cachix.org
+            extra-trusted-public-keys = mlavrinenko.cachix.org-1:vNcY3Nf5Y1J0D30uNAwrw44CBHbHDd1tGiA18ANz4XY=
       - uses: DeterminateSystems/magic-nix-cache-action@main
 
       # Same dev shell as local development, so CI and `just check` match.
@@ -36,6 +40,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: DeterminateSystems/nix-installer-action@main
+        with:
+          extra-conf: |
+            extra-substituters = https://mlavrinenko.cachix.org
+            extra-trusted-public-keys = mlavrinenko.cachix.org-1:vNcY3Nf5Y1J0D30uNAwrw44CBHbHDd1tGiA18ANz4XY=
       - uses: DeterminateSystems/magic-nix-cache-action@main
 
       - name: Coverage (fails under 70%)
